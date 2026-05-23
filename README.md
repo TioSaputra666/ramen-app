@@ -28,3 +28,9 @@ Aplikasi ini menggunakan elemen desain khusus untuk memperkuat identitas merek r
 - **Iconography**: Penggunaan emoji bertema Jepang seperti 🍜, 🍥, dan 🏮.
 
 *Rasakan kehangatan kaldu otentik langsung dari ponsel Anda!*
+
+
+<img width="250" alt="Screenshot_20260523_102011" src="https://github.com/user-attachments/assets/b1d762b1-d005-463b-ad60-6e19bd9f3b1b" />
+<img width="250" alt="Screenshot_20260523_102019" src="https://github.com/user-attachments/assets/e1a5c2a5-8cb4-4b86-b7aa-23d21e7be831" />
+<img width="250" alt="Screenshot_20260523_102042" src="https://github.com/user-attachments/assets/f876eaf4-135c-431b-b815-e250e0d24253" />
+<img width="250" alt="Screenshot_20260523_102050" src="https://github.com/user-attachments/assets/711e68d3-f71d-4c8d-b5c0-2f01e073145b" />
